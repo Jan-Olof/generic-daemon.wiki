@@ -1,1 +1,1 @@
-[Database](/databases)
+[Database](https://github.com/Jan-Olof/generic-daemon/wiki/Databases)
